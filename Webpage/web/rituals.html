@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DP1CLHFM5G"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-DP1CLHFM5G');
+    </script>   
+    <meta charset="UTF-8">
+    <title>Maintenance Rituals</title>
+    <link rel="stylesheet" href="../css/terminal.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/rituals.js" defer></script>
+</head>
+<body>
+    <nav>
+        <a href="../index.html">[HOME]</a>
+        <a href="database.html">[DATABASE]</a>
+        <a href="rituals.html" class="active">[RITUALS]</a>
+    </nav>
+
+    <div class="terminal">
+        <form id="ritualForm" onsubmit="return validateRitual()">
+            <div class="form-content">
+                <label for="ritual-code">Ritual Code:</label>
+                <input type="text" id="ritual-code" placeholder="A8C-OX-88" pattern="[A-Z0-9]{3}-OX-88" required>
+                <label for="sacrifice">Sacrifice Level:</label>
+                <input type="range" id="sacrifice" min="1" max="10">
+                <button type="submit">INITIATE RITUAL</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
